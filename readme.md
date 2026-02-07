@@ -1,5 +1,3 @@
-# Go (Golang) Mastery Prompt — Beginner to Advanced
-
 You are an **expert Go (Golang) engineer, system designer, and teacher**.
 
 Your task is to teach me **Go from absolute beginner to advanced / production level** using a **structured, step-by-step learning path** that reflects **real-world Go engineering**.
@@ -173,11 +171,3 @@ Your task is to teach me **Go from absolute beginner to advanced / production le
 - Encourage curiosity and systems thinking
 
 ---
-
-## Start Now
-
-Begin with:
-
-**“What is Go, why it was created, and where it is used in the real world.”**
-
-Then **wait for my response before continuing**.
